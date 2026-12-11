@@ -1,0 +1,305 @@
+/* ==========================================================================
+   GOLD ANDIJAN — Responsive Stylesheet (320px to 1920px+)
+   ========================================================================== */
+
+/* 1920px+ Wide Displays */
+@media (min-width: 1600px) {
+  .container {
+    width: min(1480px, 100% - 48px);
+  }
+
+  .hero-carousel {
+    height: 760px;
+  }
+}
+
+/* 1024px–1199px Laptops */
+@media (max-width: 1199px) {
+  .main-nav {
+    gap: 14px;
+  }
+
+  .main-nav .nav-link {
+    font-size: 0.8rem;
+  }
+
+  .limited-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* <= 1024px Tablets & Small Laptops */
+@media (max-width: 1024px) {
+  .main-nav {
+    display: none;
+  }
+
+  .hamburger-btn {
+    display: inline-flex;
+  }
+
+  .category-strip-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-img-frame img {
+    height: 380px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Keep quick actions visible on touchscreens */
+  .card-hover-actions {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* <= 768px Tablets */
+@media (max-width: 768px) {
+  .section-pad {
+    padding: 58px 0;
+  }
+
+  .hero-carousel {
+    height: 540px;
+  }
+
+  .hero-glass-card {
+    margin-left: 0;
+    padding: 26px 24px;
+  }
+
+  .promo-slide {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .promo-slide-copy {
+    padding: 28px 24px 62px;
+  }
+
+  .promo-slide-media img {
+    max-height: 250px;
+  }
+
+  .limited-grid,
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .category-strip-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .carousel-arrow {
+    top: auto;
+    bottom: 14px;
+    transform: none;
+    width: 36px;
+    height: 36px;
+    font-size: 0.9rem;
+  }
+
+  .carousel-arrow.prev { left: 14px; }
+  .carousel-arrow.next { right: 14px; }
+
+  .countdown-card {
+    padding: 24px 20px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .modal-detail-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .related-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .luxury-form .form-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lang-switcher {
+    display: none;
+  }
+
+  .mobile-drawer .lang-switcher {
+    display: inline-flex;
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+/* <= 480px Mobile Phones (425px, 375px, 320px) */
+@media (max-width: 480px) {
+  .container {
+    width: calc(100% - 20px);
+  }
+
+  .announcement-bar {
+    font-size: 0.7rem;
+    padding: 6px 0;
+  }
+
+  .header-inner {
+    min-height: 62px;
+    gap: 4px;
+  }
+
+  .header-left {
+    gap: 6px;
+    min-width: 0;
+  }
+
+  .brand-emblem svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .brand-text strong {
+    font-size: 0.92rem;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
+  }
+
+  .brand-text small {
+    font-size: 0.48rem;
+    letter-spacing: 0.14em;
+  }
+
+  .header-actions {
+    gap: 2px;
+    flex-shrink: 0;
+  }
+
+  .icon-btn {
+    width: 32px;
+    height: 32px;
+  }
+
+  .hero-carousel {
+    height: 490px;
+  }
+
+  .hero-glass-card {
+    padding: 20px 16px 56px;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+    padding: 11px 16px;
+    font-size: 0.76rem;
+  }
+
+  .countdown-timer {
+    gap: 6px;
+  }
+
+  .time-box {
+    min-width: 58px;
+    padding: 10px 6px;
+  }
+
+  .time-box strong {
+    font-size: 1.4rem;
+  }
+
+  .product-grid,
+  .limited-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .card-body {
+    padding: 10px;
+  }
+
+  .card-title {
+    font-size: 0.94rem;
+  }
+
+  .card-hover-actions {
+    position: static;
+    opacity: 1;
+    transform: none;
+    padding: 0 10px 10px;
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .card-action-btn {
+    padding: 8px 10px;
+    font-size: 0.68rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .contact-card,
+  .newsletter-card,
+  .product-modal {
+    padding: 20px 16px;
+  }
+
+  .toast-container {
+    left: 12px;
+    right: 12px;
+    bottom: 14px;
+    max-width: none;
+  }
+
+  .back-to-top {
+    bottom: 14px;
+    left: 14px;
+    width: 38px;
+    height: 38px;
+  }
+}
+
+/* 320px Extra-Narrow Mobile Guard */
+@media (max-width: 359px) {
+  .brand-emblem {
+    display: none;
+  }
+
+  .brand-text strong {
+    font-size: 0.82rem;
+    letter-spacing: 0.04em;
+  }
+
+  .icon-btn {
+    width: 28px;
+    height: 28px;
+  }
+
+  .category-strip-grid,
+  .product-grid,
+  .limited-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .countdown-timer {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GOLD ANDIJAN — Luxury Jewelry Store | Har bir taqinchoqda o‘ziga xos nafislik</title>
+  <meta name="description" content="GOLD ANDIJAN — xalqaro darajadagi hashamatli zargarlik buyumlari internet-do‘koni. 90 xil eksklyuziv uzuklar, ziraklar, brasletlar, bo‘yin taqinchoqlari va Limited Collection." />
+  <meta name="keywords" content="GOLD ANDIJAN, luxury jewelry, uzuklar, ziraklar, brasletlar, bo'yin taqinchoqlari, gold ring, diamond earrings, limited edition jewelry" />
+  <meta property="og:title" content="GOLD ANDIJAN — Luxury Jewelry Online Store" />
+  <meta property="og:description" content="Har bir taqinchoqda o‘ziga xos nafislik. 18K va 24K oltin, brilliant va tabiiy marvarid zargarlik buyumlari." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111111'/%3E%3Cpath d='M18 22h28l10 12-24 22L8 34 18 22z' fill='none' stroke='%23D4AF37' stroke-width='3'/%3E%3Cpath d='M8 34h48M18 22l14 34 14-34' fill='none' stroke='%23D4AF37' stroke-width='2'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive.css" />
+</head>
+<body>
+  <!-- Luxury Loading Screen -->
+  <div id="page-loader" class="page-loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-diamond" aria-hidden="true"></div>
+      <p class="loader-brand">GOLD ANDIJAN</p>
+      <p class="loader-sub" data-i18n="brand.tagline">LUXURY IS IN EVERY DETAIL</p>
+    </div>
+  </div>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <span data-i18n="announcement.text">Bepul premium yetkazib berish — O‘zbekiston bo‘ylab va xalqaro sug‘urtalangan pochta</span>
+      <span class="announcement-sep" aria-hidden="true">•</span>
+      <button type="button" class="announcement-link" data-scroll-to="#limited-section" data-i18n="announcement.cta">Limited Edition 2026</button>
+    </div>
+  </div>
+
+  <!-- Sticky Glassmorphism Header -->
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <div class="header-left">
+        <button type="button" id="hamburger-btn" class="icon-btn hamburger-btn" aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+        <a href="#home" class="brand-logo" id="logo-home-link">
+          <span class="brand-emblem" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 64 64" fill="none">
+              <path d="M18 16h28l10 14-24 24L8 30 18 16z" stroke="#D4AF37" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M8 30h48M18 16l14 38 14-38" stroke="#D4AF37" stroke-width="2"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>GOLD ANDIJAN</strong>
+            <small>FINE JEWELRY</small>
+          </span>
+        </a>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active" data-nav="home" data-i18n="nav.home">Bosh sahifa</a>
+        <a href="#catalog" class="nav-link" data-cat-link="rings" data-i18n="nav.rings">Uzuklar</a>
+        <a href="#catalog" class="nav-link" data-cat-link="earrings" data-i18n="nav.earrings">Ziraklar</a>
+        <a href="#catalog" class="nav-link" data-cat-link="bracelets" data-i18n="nav.bracelets">Brasletlar</a>
+        <a href="#catalog" class="nav-link" data-cat-link="necklaces" data-i18n="nav.necklaces">Bo‘yin taqinchoqlari</a>
+        <a href="#limited-section" class="nav-link nav-limited" data-cat-link="limited" data-i18n="nav.limited">Limited Collection</a>
+        <a href="#about" class="nav-link" data-nav="about" data-i18n="nav.about">Biz haqimizda</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="search-toggle-btn" class="icon-btn" aria-label="Search" title="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </button>
+
+        <button type="button" id="theme-toggle-btn" class="icon-btn" aria-label="Toggle Dark Mode" title="Dark / Light Mode">
+          <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+          <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
+        </button>
+
+        <button type="button" id="wishlist-open-btn" class="icon-btn badge-btn" aria-label="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          <span id="wishlist-badge" class="count-badge">0</span>
+        </button>
+
+        <button type="button" id="cart-open-btn" class="icon-btn badge-btn" aria-label="Shopping Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 01-8 0"/></svg>
+          <span id="cart-badge" class="count-badge">0</span>
+        </button>
+
+        <div class="lang-switcher" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="uz">🇺🇿 <span>UZ</span></button>
+          <button type="button" class="lang-btn" data-lang="ru">🇷🇺 <span>RU</span></button>
+          <button type="button" class="lang-btn" data-lang="en">🇬🇧 <span>EN</span></button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Expandable Search Bar -->
+    <div id="header-search-bar" class="header-search-bar" hidden>
+      <div class="container search-bar-inner">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input type="search" id="header-search-input" placeholder="Zargarlik buyumlarini qidiring..." data-i18n-placeholder="search.placeholder" />
+        <button type="button" id="header-search-clear" class="text-btn" data-i18n="search.clear">Tozalash</button>
+        <button type="button" id="header-search-close" class="icon-btn" aria-label="Close search">✕</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Hamburger Drawer -->
+  <div id="mobile-nav-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="mobile-nav-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-head">
+      <span class="brand-text"><strong>GOLD ANDIJAN</strong></span>
+      <button type="button" id="mobile-nav-close" class="icon-btn" aria-label="Close Menu">✕</button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="#home" class="mobile-link" data-nav="home" data-i18n="nav.home">Bosh sahifa</a>
+      <a href="#catalog" class="mobile-link" data-cat-link="rings" data-i18n="nav.rings">Uzuklar</a>
+      <a href="#catalog" class="mobile-link" data-cat-link="earrings" data-i18n="nav.earrings">Ziraklar</a>
+      <a href="#catalog" class="mobile-link" data-cat-link="bracelets" data-i18n="nav.bracelets">Brasletlar</a>
+      <a href="#catalog" class="mobile-link" data-cat-link="necklaces" data-i18n="nav.necklaces">Bo‘yin taqinchoqlari</a>
+      <a href="#limited-section" class="mobile-link mobile-limited" data-cat-link="limited" data-i18n="nav.limited">Limited Collection</a>
+      <a href="#about" class="mobile-link" data-nav="about" data-i18n="nav.about">Biz haqimizda</a>
+      <a href="#faq" class="mobile-link" data-nav="faq" data-i18n="nav.faq">FAQ</a>
+      <a href="#contact" class="mobile-link" data-nav="contact" data-i18n="nav.contact">Aloqa</a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <div class="lang-switcher mobile-langs" role="group" aria-label="Language">
+        <button type="button" class="lang-btn active" data-lang="uz">🇺🇿 O‘zbek</button>
+        <button type="button" class="lang-btn" data-lang="ru">🇷🇺 Русский</button>
+        <button type="button" class="lang-btn" data-lang="en">🇬🇧 English</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Storefront Content -->
+  <main id="storefront-main">
+    <!-- 1. Hero Carousel Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-carousel" id="hero-carousel" aria-roledescription="carousel">
+        <div class="hero-slides" id="hero-slides"></div>
+
+        <div class="hero-overlay-content">
+          <div class="container hero-content-inner">
+            <div class="hero-glass-card">
+              <span class="hero-eyebrow" id="hero-slide-eyebrow">2026 SIGNATURE ATELIER</span>
+              <h1 class="hero-title">GOLD ANDIJAN</h1>
+              <p class="hero-subtitle" data-i18n="hero.subtitle">Har bir taqinchoqda o‘ziga xos nafislik</p>
+              <p class="hero-slide-caption" id="hero-slide-caption"></p>
+              <div class="hero-cta-group">
+                <a href="#catalog" class="btn btn-gold" id="hero-explore-btn" data-i18n="hero.ctaCollection">Kolleksiyani ko‘rish</a>
+                <a href="#limited-section" class="btn btn-outline-light" data-i18n="hero.ctaLimited">Limited Collection</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="carousel-arrow prev" id="hero-prev" aria-label="Previous slide">&#10094;</button>
+        <button type="button" class="carousel-arrow next" id="hero-next" aria-label="Next slide">&#10095;</button>
+        <div class="carousel-dots" id="hero-dots" aria-label="Slide indicators"></div>
+      </div>
+    </section>
+
+    <!-- 2. Luxury Category Highlights Strip -->
+    <section class="category-strip section-pad-sm">
+      <div class="container">
+        <div class="category-strip-grid reveal">
+          <button type="button" class="cat-tile" data-cat-link="rings">
+            <span class="cat-tile-count">25</span>
+            <strong data-i18n="cat.rings">Uzuklar</strong>
+            <small data-i18n="cat.ringsSub">18K Oltin &amp; Brilliant</small>
+          </button>
+          <button type="button" class="cat-tile" data-cat-link="earrings">
+            <span class="cat-tile-count">30</span>
+            <strong data-i18n="cat.earrings">Ziraklar</strong>
+            <small data-i18n="cat.earringsSub">Halqa, Marvarid &amp; Stud</small>
+          </button>
+          <button type="button" class="cat-tile" data-cat-link="bracelets">
+            <span class="cat-tile-count">15</span>
+            <strong data-i18n="cat.bracelets">Brasletlar</strong>
+            <small data-i18n="cat.braceletsSub">Zanjir &amp; Tennis</small>
+          </button>
+          <button type="button" class="cat-tile" data-cat-link="necklaces">
+            <span class="cat-tile-count">15</span>
+            <strong data-i18n="cat.necklaces">Bo‘yin taqinchoqlari</strong>
+            <small data-i18n="cat.necklacesSub">Kulon &amp; Choker</small>
+          </button>
+          <button type="button" class="cat-tile cat-tile-limited" data-cat-link="limited">
+            <span class="cat-tile-count">5</span>
+            <strong data-i18n="cat.limited">Limited Collection</strong>
+            <small data-i18n="cat.limitedSub">Noyob Eksklyuziv</small>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Editorial Advertising & Promo Carousel -->
+    <section class="promo-section section-pad-sm">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="promo.kicker">CURATED CAMPAIGNS</span>
+          <h2 class="section-title" data-i18n="promo.title">Eksklyuziv Kolleksiyalar</h2>
+        </div>
+
+        <div class="promo-carousel reveal" id="promo-carousel">
+          <div class="promo-track" id="promo-track"></div>
+          <button type="button" class="carousel-arrow prev" id="promo-prev" aria-label="Previous campaign">&#10094;</button>
+          <button type="button" class="carousel-arrow next" id="promo-next" aria-label="Next campaign">&#10095;</button>
+          <div class="carousel-dots" id="promo-dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Sale Countdown Banner -->
+    <section class="countdown-section">
+      <div class="container">
+        <div class="countdown-card glass-dark reveal">
+          <div class="countdown-copy">
+            <span class="gold-pill" data-i18n="countdown.badge">SPECIAL SEASONAL PRIVILEGE</span>
+            <h2 data-i18n="countdown.title">Qishki Oltin Chegirmalar — 25% gacha</h2>
+            <p data-i18n="countdown.desc">Tanlangan brilliant uzuklar, ziraklar va marvarid marjonlar uchun cheklangan vaqtli taklif.</p>
+          </div>
+          <div class="countdown-timer" id="sale-countdown" aria-live="polite">
+            <div class="time-box"><strong id="cd-days">04</strong><span data-i18n="countdown.days">Kun</span></div>
+            <div class="time-box"><strong id="cd-hours">18</strong><span data-i18n="countdown.hours">Soat</span></div>
+            <div class="time-box"><strong id="cd-mins">45</strong><span data-i18n="countdown.mins">Daqiqa</span></div>
+            <div class="time-box"><strong id="cd-secs">30</strong><span data-i18n="countdown.secs">Soniya</span></div>
+          </div>
+          <button type="button" class="btn btn-gold" id="countdown-shop-btn" data-i18n="countdown.cta">Chegirmalarni ko‘rish</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Limited Collection Exclusive Spotlight -->
+    <section id="limited-section" class="limited-section section-pad">
+      <div class="container">
+        <div class="section-header light reveal">
+          <span class="section-kicker" data-i18n="limited.kicker">HIGH JEWELRY ARCHIVE</span>
+          <h2 class="section-title" data-i18n="limited.title">Limited Collection — 5 ta Noyob Asar</h2>
+          <p class="section-subtitle" data-i18n="limited.subtitle">Har bir buyum qo‘l mehnati bilan yagona nusxalarda yaratilgan va raqamlangan sertifikat bilan taqdim etiladi.</p>
+        </div>
+        <div class="limited-grid" id="limited-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. Full 90-Product Catalog with Real-Time Search & Filters -->
+    <section id="catalog" class="catalog-section section-pad">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="catalog.kicker">SIGNATURE BOUTIQUE</span>
+          <h2 class="section-title" data-i18n="catalog.title">Barcha Zargarlik Buyumlari</h2>
+          <p class="section-subtitle" data-i18n="catalog.subtitle">90 ta asl dizayndagi uzuklar, ziraklar, brasletlar, bo‘yin taqinchoqlari va cheklangan kolleksiya.</p>
+        </div>
+
+        <!-- Filter & Search Controls -->
+        <div class="catalog-controls glass-panel reveal">
+          <div class="controls-top">
+            <div class="search-field">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+              <input type="search" id="catalog-search" placeholder="Nomi yoki material bo‘yicha qidirish..." data-i18n-placeholder="catalog.searchPlaceholder" />
+            </div>
+
+            <div class="filter-toggles">
+              <button type="button" class="chip-toggle" id="filter-new-btn" data-i18n="catalog.onlyNew">Yangi (NEW)</button>
+              <button type="button" class="chip-toggle" id="filter-sale-btn" data-i18n="catalog.onlySale">Chegirma (SALE)</button>
+            </div>
+
+            <div class="sort-wrap">
+              <label for="catalog-sort" class="sr-only" data-i18n="catalog.sortLabel">Saralash</label>
+              <select id="catalog-sort" class="select-luxury">
+                <option value="featured" data-i18n="sort.featured">Tavsiya etilgan</option>
+                <option value="price-asc" data-i18n="sort.priceAsc">Arzondan qimmatga</option>
+                <option value="price-desc" data-i18n="sort.priceDesc">Qimmatdan arzonga</option>
+                <option value="newest" data-i18n="sort.newest">Eng yangilari</option>
+                <option value="rating" data-i18n="sort.rating">Reyting bo‘yicha</option>
+                <option value="sale" data-i18n="sort.sale">Chegirmadagilar</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="controls-bottom">
+            <div class="category-tabs" id="category-tabs" role="tablist" aria-label="Product Categories">
+              <button type="button" class="cat-tab active" data-cat="all"><span data-i18n="cat.all">Barchasi</span> <em>90</em></button>
+              <button type="button" class="cat-tab" data-cat="rings"><span data-i18n="cat.rings">Uzuklar</span> <em>25</em></button>
+              <button type="button" class="cat-tab" data-cat="earrings"><span data-i18n="cat.earrings">Ziraklar</span> <em>30</em></button>
+              <button type="button" class="cat-tab" data-cat-group="wrist-neck" data-cat="bracelets"><span data-i18n="cat.bracelets">Brasletlar</span> <em>15</em></button>
+              <button type="button" class="cat-tab" data-cat="necklaces"><span data-i18n="cat.necklaces">Bo‘yin taqinchoqlari</span> <em>15</em></button>
+              <button type="button" class="cat-tab" data-cat="limited"><span data-i18n="cat.limited">Limited Edition</span> <em>5</em></button>
+            </div>
+
+            <div class="price-filter-group">
+              <label for="price-range-select" data-i18n="catalog.priceLabel">Narx:</label>
+              <select id="price-range-select" class="select-luxury select-sm">
+                <option value="all" data-i18n="price.all">Barcha narxlar</option>
+                <option value="0-500" data-i18n="price.under500">$500 gacha</option>
+                <option value="500-1200" data-i18n="price.mid">$500 – $1,200</option>
+                <option value="1200-3000" data-i18n="price.high">$1,200 – $3,000</option>
+                <option value="3000-99999" data-i18n="price.luxury">$3,000+</option>
+              </select>
+              <button type="button" id="reset-filters-btn" class="text-btn" data-i18n="catalog.reset">Filterni tozalash</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-meta-bar">
+          <p id="catalog-result-count" class="result-count"></p>
+          <div class="view-mode-wrap">
+            <button type="button" id="toggle-show-all-btn" class="btn-outline-dark btn-sm" data-i18n="catalog.showAll">Barchasini ko‘rsatish (90)</button>
+          </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="product-grid" id="product-grid"></div>
+
+        <!-- Empty Search State -->
+        <div id="catalog-empty" class="empty-state" hidden>
+          <div class="empty-icon">◇</div>
+          <h3 data-i18n="catalog.emptyTitle">Hech qanday mahsulot topilmadi</h3>
+          <p data-i18n="catalog.emptyDesc">Qidiruv so‘zini o‘zgartiring yoki barcha filtrlarni tozalang.</p>
+          <button type="button" id="empty-reset-btn" class="btn btn-gold" data-i18n="catalog.reset">Filterni tozalash</button>
+        </div>
+
+        <!-- Pagination Bar -->
+        <div id="catalog-pagination" class="pagination-bar"></div>
+      </div>
+    </section>
+
+    <!-- 7. About Us, Craftsmanship & Delivery/Payment Info -->
+    <section id="about" class="about-section section-pad">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media reveal">
+            <div class="about-img-frame">
+              <img src="https://images.pexels.com/photos/12471831/pexels-photo-12471831.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="GOLD ANDIJAN Atelier Craftsmanship" loading="lazy" />
+            </div>
+            <div class="about-stat-badge glass-panel">
+              <strong>100%</strong>
+              <span data-i18n="about.badgeText">Sertifikatlangan 585 / 750 Oltin</span>
+            </div>
+          </div>
+
+          <div class="about-content reveal">
+            <span class="section-kicker" data-i18n="about.kicker">OUR HERITAGE</span>
+            <h2 class="section-title left" data-i18n="about.title">GOLD ANDIJAN — Zargarlik San’atining Cho‘qqisi</h2>
+            <p class="about-lead" data-i18n="about.lead">Andijonning boy hunarmandchilik an’analari va Yevropaning zamonaviy minimalist hashamati bir nuqtada tutashgan brend.</p>
+            <p data-i18n="about.body">Har bir uzuk, zirak, braslet va marjon GIA sertifikatiga ega tabiiy olmoslar, sara marvaridlar hamda 18K/24K sof oltindan tajribali zargarlar tomonidan yaratiladi. GOLD ANDIJAN — bu shunchaki bezak emas, avloddan avlodga o‘tadigan merosdir.</p>
+
+            <div class="service-pillars" id="delivery">
+              <div class="pillar-card">
+                <span class="pillar-icon">✦</span>
+                <div>
+                  <h4 data-i18n="service.deliveryTitle">Tezkor va Sug‘urtalangan Yetkazib Berish</h4>
+                  <p data-i18n="service.deliveryDesc">Andijon, Toshkent va barcha viloyatlarga 24–48 soat ichida bepul kuryer yetkazib berishi.</p>
+                </div>
+              </div>
+              <div class="pillar-card">
+                <span class="pillar-icon">◈</span>
+                <div>
+                  <h4 data-i18n="service.paymentTitle">Qulay To‘lov Usullari</h4>
+                  <p data-i18n="service.paymentDesc">Uzcard, Humo, Visa, Mastercard, naqd va foizsiz bo‘lib to‘lash imkoniyati (demo vitrina).</p>
+                </div>
+              </div>
+              <div class="pillar-card">
+                <span class="pillar-icon">✧</span>
+                <div>
+                  <h4 data-i18n="service.warrantyTitle">Umrbod Kafolat va Qadoqlash</h4>
+                  <p data-i18n="service.warrantyDesc">Barcha buyumlar baxmal sovg‘a qutisi, probali muhr va rasmiy sifat pasporti bilan topshiriladi.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ Accordion Section -->
+    <section id="faq" class="faq-section section-pad">
+      <div class="container container-narrow">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="faq.kicker">CLIENT CONCIERGE</span>
+          <h2 class="section-title" data-i18n="faq.title">Ko‘p So‘raladigan Savollar</h2>
+        </div>
+        <div class="faq-list reveal" id="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- 9. Contact & Newsletter Section -->
+    <section id="contact" class="contact-section section-pad">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <span class="section-kicker" data-i18n="contact.kicker">PRIVATE CONCIERGE</span>
+            <h2 class="section-title left" data-i18n="contact.title">Shaxsiy Maslahat va Buyurtma</h2>
+            <p class="contact-desc" data-i18n="contact.desc">O‘lcham tanlash, maxsus gravirovka yoki VIP ko‘rik uchun so‘rov qoldiring. (Frontend demo forma)</p>
+
+            <form id="contact-form" class="luxury-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name" data-i18n="form.name">Ismingiz</label>
+                  <input type="text" id="contact-name" required minlength="2" placeholder="Malika Karimova" />
+                </div>
+                <div class="form-group">
+                  <label for="contact-phone" data-i18n="form.phone">Telefon raqamingiz</label>
+                  <input type="tel" id="contact-phone" required minlength="7" placeholder="+998 90 123 45 67" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="contact-email" data-i18n="form.email">Email</label>
+                <input type="email" id="contact-email" required placeholder="client@goldandijan.uz" />
+              </div>
+              <div class="form-group">
+                <label for="contact-message" data-i18n="form.message">Xabaringiz</label>
+                <textarea id="contact-message" rows="3" required minlength="6" placeholder="Qaysi taqinchoq sizni qiziqtirmoqda?"></textarea>
+              </div>
+              <button type="submit" class="btn btn-gold btn-full" data-i18n="form.send">So‘rov yuborish (Demo)</button>
+            </form>
+          </div>
+
+          <div class="newsletter-card glass-dark reveal" id="newsletter">
+            <span class="gold-pill" data-i18n="newsletter.badge">GOLD ANDIJAN CLUB</span>
+            <h3 data-i18n="newsletter.title">Yopiq Kolleksiyalar va Yangiliklarga Obuna Bo‘ling</h3>
+            <p data-i18n="newsletter.desc">Yangi Limited Edition chiqishlari va mavsumiy chegirmalar haqida birinchilardan bo‘lib xabardor bo‘ling.</p>
+
+            <form id="newsletter-form" class="newsletter-form" novalidate>
+              <input type="email" id="newsletter-email" required placeholder="Email manzilingiz..." data-i18n-placeholder="newsletter.placeholder" />
+              <button type="submit" class="btn btn-gold" data-i18n="newsletter.cta">Obuna bo‘lish</button>
+            </form>
+
+            <div class="boutique-direct">
+              <div class="direct-item">
+                <span data-i18n="contact.showroomLabel">Flagman Butik</span>
+                <strong data-i18n="contact.showroomAddr">Andijon sh., Bobur shoh ko‘chasi, 45</strong>
+              </div>
+              <div class="direct-item">
+                <span data-i18n="contact.phoneLabel">Aloqa markazi</span>
+                <strong>+998 (74) 225-77-77</strong>
+              </div>
+              <div class="social-pills">
+                <a href="https://t.me/goldandijan" target="_blank" rel="noopener noreferrer" class="social-pill">Telegram</a>
+                <a href="https://instagram.com/goldandijan" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 404 Page View (Frontend Router Demo) -->
+  <section id="not-found-view" class="not-found-view section-pad" hidden>
+    <div class="container not-found-inner">
+      <div class="not-found-code">404</div>
+      <h1 data-i18n="notFound.title">Sahifa topilmadi</h1>
+      <p data-i18n="notFound.desc">Siz izlayotgan zargarlik sahifasi boshqa kolleksiyaga ko‘chirilgan yoki mavjud emas.</p>
+      <button type="button" id="not-found-home-btn" class="btn btn-gold" data-i18n="notFound.cta">Bosh sahifaga qaytish</button>
+    </div>
+  </section>
+
+  <!-- Premium Luxury Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-logo footer-logo">
+          <span class="brand-emblem" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 64 64" fill="none">
+              <path d="M18 16h28l10 14-24 24L8 30 18 16z" stroke="#D4AF37" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M8 30h48M18 16l14 38 14-38" stroke="#D4AF37" stroke-width="2"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>GOLD ANDIJAN</strong>
+            <small>LUXURY IS IN EVERY DETAIL</small>
+          </span>
+        </div>
+        <p data-i18n="footer.aboutText">GOLD ANDIJAN — nafislik, abadiy qiymat va yuqori zargarlik san’atining ramzi. 90 xil sara buyumlar bitta kolleksiyada.</p>
+        <div class="social-pills">
+          <a href="https://t.me/goldandijan" target="_blank" rel="noopener noreferrer" class="social-pill">Telegram</a>
+          <a href="https://instagram.com/goldandijan" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.shopTitle">Xarid qilish</h4>
+        <ul>
+          <li><a href="#catalog" data-i18n="footer.allProducts" data-cat-link="all">Barcha mahsulotlar</a></li>
+          <li><a href="#limited-section" data-i18n="nav.limited" data-cat-link="limited">Limited Collection</a></li>
+          <li><a href="#delivery" data-i18n="footer.delivery">Yetkazib berish va to‘lov</a></li>
+          <li><a href="#faq" data-i18n="nav.faq">Ko‘p so‘raladigan savollar</a></li>
+          <li><a href="#404" id="demo-404-link" data-i18n="footer.page404">404 Sahifa ko‘rinishi</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.catTitle">Kategoriyalar</h4>
+        <ul>
+          <li><a href="#catalog" data-cat-link="rings" data-i18n="cat.rings">Uzuklar (25)</a></li>
+          <li><a href="#catalog" data-cat-link="earrings" data-i18n="cat.earrings">Ziraklar (30)</a></li>
+          <li><a href="#catalog" data-cat-link="bracelets" data-i18n="cat.bracelets">Brasletlar (15)</a></li>
+          <li><a href="#catalog" data-cat-link="necklaces" data-i18n="cat.necklaces">Bo‘yin taqinchoqlari (15)</a></li>
+          <li><a href="#catalog" data-cat-link="limited" data-i18n="cat.limited">Limited Collection (5)</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.contactTitle">Aloqa</h4>
+        <ul class="footer-contact-list">
+          <li><span>📞</span> <a href="tel:+998742257777">+998 (74) 225-77-77</a></li>
+          <li><span>✉️</span> <a href="mailto:concierge@goldandijan.uz">concierge@goldandijan.uz</a></li>
+          <li><span>📍</span> <span data-i18n="contact.showroomAddr">Andijon sh., Bobur shoh ko‘chasi, 45</span></li>
+          <li><span>🕒</span> <span data-i18n="footer.hours">Har kuni: 10:00 – 21:00</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p data-i18n="footer.copyright">© 2026 GOLD ANDIJAN. Barcha huquqlar himoyalangan. Frontend Showcase.</p>
+        <p class="footer-demo-note" data-i18n="footer.demoNote">Savatcha va formalar frontend demo rejimida ishlaydi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Drawer -->
+  <div id="cart-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="cart-drawer" class="side-drawer" aria-hidden="true" aria-label="Shopping Cart">
+    <div class="drawer-header">
+      <h3><span data-i18n="cart.title">Savatcha</span> (<span id="cart-drawer-count">0</span>)</h3>
+      <button type="button" id="cart-close-btn" class="icon-btn" aria-label="Close Cart">✕</button>
+    </div>
+
+    <div id="cart-items-wrap" class="drawer-body"></div>
+
+    <div id="cart-empty" class="drawer-empty" hidden>
+      <div class="empty-icon">🛍</div>
+      <h4 data-i18n="cart.emptyTitle">Savatchangiz hozircha bo‘sh</h4>
+      <p data-i18n="cart.emptyDesc">O‘zingizga yoqqan nafis taqinchoqni tanlab savatchaga qo‘shing.</p>
+      <button type="button" id="cart-empty-shop-btn" class="btn btn-gold" data-i18n="cart.browse">Katalogni ko‘rish</button>
+    </div>
+
+    <div id="cart-footer" class="drawer-footer">
+      <div class="cart-summary-lines">
+        <div class="summary-row"><span data-i18n="cart.subtotal">Jami summa:</span><strong id="cart-subtotal">$0</strong></div>
+        <div class="summary-row"><span data-i18n="cart.shipping">Yetkazib berish:</span><span class="gold-text" data-i18n="cart.freeShipping">Bepul</span></div>
+        <div class="summary-row total"><span>Total:</span><strong id="cart-total">$0</strong></div>
+      </div>
+
+      <form id="checkout-demo-form" class="checkout-demo-form" hidden>
+        <p class="demo-disclaimer" data-i18n="cart.demoNotice">Demo buyurtma: haqiqiy to‘lov amalga oshirilmaydi.</p>
+        <input type="text" id="checkout-name" required placeholder="Ism va familiya" data-i18n-placeholder="form.name" />
+        <input type="tel" id="checkout-phone" required placeholder="+998 90 123 45 67" data-i18n-placeholder="form.phone" />
+        <button type="submit" class="btn btn-gold btn-full" data-i18n="cart.confirmOrder">Buyurtmani tasdiqlash (Demo)</button>
+      </form>
+
+      <div class="drawer-actions">
+        <button type="button" id="cart-checkout-btn" class="btn btn-gold btn-full" data-i18n="cart.checkout">Buyurtma berish</button>
+        <button type="button" id="cart-clear-btn" class="btn-outline-dark btn-full" data-i18n="cart.clear">Savatchani tozalash</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Wishlist Drawer -->
+  <div id="wishlist-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="wishlist-drawer" class="side-drawer" aria-hidden="true" aria-label="Wishlist">
+    <div class="drawer-header">
+      <h3><span data-i18n="wishlist.title">Sevimlilar</span> (<span id="wishlist-drawer-count">0</span>)</h3>
+      <button type="button" id="wishlist-close-btn" class="icon-btn" aria-label="Close Wishlist">✕</button>
+    </div>
+    <div id="wishlist-items-wrap" class="drawer-body"></div>
+    <div id="wishlist-empty" class="drawer-empty" hidden>
+      <div class="empty-icon">♡</div>
+      <h4 data-i18n="wishlist.emptyTitle">Sevimlilar ro‘yxati bo‘sh</h4>
+      <p data-i18n="wishlist.emptyDesc">Yoqtirgan buyumlaringizdagi yurak belgisini bosing.</p>
+    </div>
+    <div id="wishlist-footer" class="drawer-footer">
+      <button type="button" id="wishlist-clear-btn" class="btn-outline-dark btn-full" data-i18n="wishlist.clear">Sevimlilarni tozalash</button>
+    </div>
+  </aside>
+
+  <!-- Product Detail Quick View Modal -->
+  <div id="product-modal-backdrop" class="modal-backdrop" hidden>
+    <div class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-product-title">
+      <button type="button" id="modal-close-btn" class="modal-close-btn" aria-label="Close modal">✕</button>
+      <div class="modal-body" id="product-modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Back to Top Button -->
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Scroll to top" title="Top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
